@@ -1,1 +1,4 @@
-Welcome to the adfmp1h21-birds wiki!
+# Birds Explorer: Wiki-страницы
+
+## Оглавление
+* [Сценарии использования](сценарии-использования)
